@@ -1,0 +1,16 @@
+app/
+├─ layout.tsx
+├─ page.tsx
+├─ globals.css
+components/
+├─ layout/
+│  ├─ Header.tsx
+│  ├─ Footer.tsx
+│  └─ Container.tsx
+├─ sections/
+│  ├─ Hero.tsx
+│  ├─ Trust.tsx
+│  ├─ Services.tsx
+│  ├─ Process.tsx
+│  ├─ WhyUs.tsx
+│  └─ CTA.tsx
