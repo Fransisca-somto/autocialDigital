@@ -1,5 +1,5 @@
 'use client';
-import Container from "@/autocialDigital/components/layout/Container";
+import Container from "@/components/layout/Container";
 import { TbSpeakerphone } from "react-icons/tb";
 import { BsPeople } from "react-icons/bs";
 import { getCalApi } from "@calcom/embed-react";

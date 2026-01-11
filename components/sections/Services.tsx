@@ -1,4 +1,4 @@
-import Container from "@/autocialDigital/components/layout/Container";
+import Container from "@/components/layout/Container";
 import aiAutomation from "@/public/ai-automation.webp"
 import codeVideo from "@/public/code-video.webp"
 import consultancy from "@/public/consultancy.png"

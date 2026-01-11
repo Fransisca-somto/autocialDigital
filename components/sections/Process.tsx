@@ -1,4 +1,4 @@
-import Container from "@/autocialDigital/components/layout/Container";
+import Container from "@/components/layout/Container";
 import { GiNetworkBars } from "react-icons/gi";
 import { PiShareNetworkDuotone } from "react-icons/pi";
 import { PiRocketLaunchDuotone } from "react-icons/pi";

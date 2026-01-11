@@ -1,4 +1,4 @@
-import Container from "@/autocialDigital/components/layout/Container";
+import Container from "@/components/layout/Container";
 import { FaArrowRightArrowLeft } from "react-icons/fa6";
 import { RiStackLine } from "react-icons/ri";
 import { FaCheck } from "react-icons/fa6";

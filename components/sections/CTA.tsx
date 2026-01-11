@@ -1,5 +1,5 @@
 'use client';
-import Container from "@/autocialDigital/components/layout/Container";
+import Container from "@/components/layout/Container";
 import { TbBrandWechat } from "react-icons/tb";
 import { AiTwotonePhone } from "react-icons/ai";
 import { PiAsterisk } from "react-icons/pi";

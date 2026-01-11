@@ -1,4 +1,4 @@
-import Container from "@/autocialDigital/components/layout/Container";
+import Container from "@/components/layout/Container";
 import RobotImage from "@/public/robot.jpg";
 import graphImg from "@/public/graphs.webp";
 
